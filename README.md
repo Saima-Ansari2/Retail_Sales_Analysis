@@ -1,7 +1,8 @@
 # Retail_Sales_Analysis
 
-Project Overview
-This project focuses on analyzing retail sales data using Microsoft Excel to identify sales trends, customer purchasing patterns and product category performance. An interactive dashboard was developed to present key business metrics, insights and actionable recommendations.
+## Project Overview
+T
+his project focuses on analyzing retail sales data using Microsoft Excel to identify sales trends, customer purchasing patterns and product category performance. An interactive dashboard was developed to present key business metrics, insights and actionable recommendations.
 
 ## Project Objectives
 
