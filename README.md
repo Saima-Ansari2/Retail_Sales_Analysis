@@ -41,11 +41,11 @@ The project is organized into three worksheets within a single Excel workbook:
 
 ## Dashboard Preview
 
-Dashboard.png
+![Retail Sales Dashboard](./Dashboard.png)
 
 ## Analysis Preview
 
-Analysis.png
+![Retail Sales Dashboard](./Analysis.png)
 
 ## Conclusion
 
